@@ -1,0 +1,34 @@
+{
+  "name": "commander",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/execution-engine/agent.js",
+  "types": "dist/execution-engine/agent.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/execution-engine/agent.js",
+    "dev": "tsx src/execution-engine/agent.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anhadh3101/commander.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anhadh3101/commander/issues"
+  },
+  "homepage": "https://github.com/anhadh3101/commander#readme",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.167",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
